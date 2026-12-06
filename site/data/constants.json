@@ -1,0 +1,651 @@
+{
+ "blackSun": {
+  "coilTurnCountN": {
+   "provisionalRenderTurns": 7,
+   "source": "Stars Regions and Black Sun Coil",
+   "tag": "UNDEFINED",
+   "value": null
+  },
+  "depthKm": {
+   "boardVar": "DEPTH (R-X-axis)",
+   "provisionalRenderUnits": 12.5,
+   "tag": "UNDEFINED",
+   "value": null
+  },
+  "variants": {
+   "earth": {
+    "description": "Black Sun helix centered directly beneath Full Earth Center with a wide sub-plane orbit ring while Magnetic North sits offset.",
+    "id": "earth",
+    "name": "Black Sun / Earth",
+    "source": "Brian Whiteboard Panel 8"
+   },
+   "fixed": {
+    "description": "Black Sun helix remains fixed beneath Full Earth Center while Magnetic North/Polaris orbits offset, beaming energy diagonally up to Polaris.",
+    "id": "fixed",
+    "name": "Fixed Black Sun",
+    "source": "Brian Whiteboard Panel 8"
+   },
+   "local": {
+    "description": "Black Sun helix sits directly beneath Current Magnetic North and migrates with it around Full Earth over 26,000 years (closest to Black Sun transcript).",
+    "id": "local",
+    "name": "Local Black Sun",
+    "source": "Brian Whiteboard Panel 8; Black Sun transcript"
+   }
+  },
+  "widthKm": {
+   "boardVar": "WIDTH (R from Earth center)",
+   "provisionalRenderUnits": 4.0,
+   "tag": "UNDEFINED",
+   "value": null
+  }
+ },
+ "fractal360": {
+  "flagRef": "FLAG E-1",
+  "note": "90 deg = 21,600 s / 360 min / 6 h (quarter day); 180 deg = 43,200 s / 720 min / 12 h (half day). Whiteboard mixed 180 deg seconds/minutes into the 90 deg row.",
+  "rows": [
+   {
+    "degrees": 1,
+    "greatYearYears": 72.2222,
+    "label": "1 Degree",
+    "solarDay": {
+     "hours": 0.066667,
+     "minutes": 4,
+     "seconds": 240
+    },
+    "solarYearDays": 1.014583,
+    "tag": "DERIVED"
+   },
+   {
+    "degrees": 30,
+    "greatYearYears": 2166.6667,
+    "label": "30 Degrees (1 Zodiacal Cycle)",
+    "solarDay": {
+     "hours": 2,
+     "minutes": 120,
+     "seconds": 7200
+    },
+    "solarYearDays": 30.4375,
+    "tag": "DERIVED"
+   },
+   {
+    "boardErrorText": "43,200 seconds / 720 minutes / 6 hours",
+    "degrees": 90,
+    "greatYearYears": 6500,
+    "label": "90 Degrees (1 Season = 3 Zodiacal Cycles)",
+    "solarDay": {
+     "hours": 6,
+     "minutes": 360,
+     "seconds": 21600
+    },
+    "solarYearDays": 91.3125,
+    "tag": "FIXED"
+   },
+   {
+    "degrees": 180,
+    "greatYearYears": 13000,
+    "label": "180 Degrees (Half Cycle / 1-Way Black Sun Leg)",
+    "solarDay": {
+     "hours": 12,
+     "minutes": 720,
+     "seconds": 43200
+    },
+    "solarYearDays": 182.625,
+    "tag": "DERIVED"
+   },
+   {
+    "degrees": 360,
+    "greatYearYears": 26000,
+    "label": "360 Degrees (1 Solar Day = 1 Solar Year = 1 Great Year)",
+    "solarDay": {
+     "hours": 24,
+     "minutes": 1440,
+     "seconds": 86400
+    },
+    "solarYearDays": 365.25,
+    "tag": "CLAIMED"
+   }
+  ]
+ },
+ "greatYear": {
+  "ascendingYears": {
+   "flagRef": "FLAG E-4",
+   "source": "Brian Whiteboard Panel 5",
+   "tag": "CLAIMED",
+   "value": 13000
+  },
+  "currentEpochExactDate": {
+   "gap": "GAP — MISSING SOURCE: Encyclopedia Part 19 — Cosmic Epochs",
+   "tag": "UNDEFINED",
+   "value": null
+  },
+  "descendingYears": {
+   "flagRef": "FLAG E-4",
+   "source": "Brian Whiteboard Panel 5",
+   "tag": "CLAIMED",
+   "value": 13000
+  },
+  "greatCircleRadiusKm": {
+   "note": "Configurable in 3D UI until settled",
+   "provisionalRenderUnits": 8.0,
+   "tag": "UNDEFINED",
+   "value": null
+  },
+  "greatSeasonYears": {
+   "inputs": "26,000 / 4",
+   "tag": "DERIVED",
+   "value": 6500
+  },
+  "pangeaAnchorYearsAgo": {
+   "source": "No Lithospheric Plates",
+   "tag": "CLAIMED",
+   "value": 12000
+  },
+  "periodYears": {
+   "classicalPrecession": 25920,
+   "flagRef": "FLAG E-5",
+   "measuredPrecession": 25772,
+   "source": "The Great One Circle; Brian Whiteboard",
+   "tag": "CLAIMED",
+   "value": 26000
+  },
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Autumn",
+   "Winter"
+  ],
+  "yearsPerDegree": {
+   "inputs": "26,000 / 360",
+   "tag": "DERIVED",
+   "value": 72.222222
+  },
+  "zodiacAgeYears": {
+   "inputs": "26,000 / 12",
+   "tag": "DERIVED",
+   "value": 2166.666667,
+   "videoStated": 2166.7
+  },
+  "zodiacOrder": [
+   "Pisces",
+   "Aquarius",
+   "Capricorn",
+   "Sagittarius",
+   "Scorpio",
+   "Libra",
+   "Virgo",
+   "Leo",
+   "Cancer",
+   "Gemini",
+   "Taurus",
+   "Aries"
+  ]
+ },
+ "kinematics": {
+  "leapYearIntervalYears": {
+   "days": 366,
+   "source": "Visible Sky",
+   "tag": "CLAIMED",
+   "value": 4
+  },
+  "moonAngularDegPerDaySetA": {
+   "degPerHour": 14.4833,
+   "flagRef": "FLAG E-7",
+   "lagDeg": 12.4,
+   "source": "Angular Speed of Moon",
+   "tag": "FLAGGED",
+   "value": 347.6,
+   "videoStatedDegPerHour": 14.46
+  },
+  "moonAngularDegPerDaySetB": {
+   "flagRef": "FLAG E-7",
+   "lagDeg": 12.8,
+   "source": "Motions of Sun and Moon",
+   "tag": "FLAGGED",
+   "value": 347.2
+  },
+  "moonDayHours": {
+   "display": "24h 52m",
+   "flagRef": "FLAG E-7",
+   "setBHours": 24.88,
+   "tag": "DERIVED",
+   "value": 24.8667
+  },
+  "moonShoPeriodDays": {
+   "halfCyclePositions": 14.25,
+   "meanRadialStepKmPerDay": 350.88,
+   "source": "Motions of Sun and Moon",
+   "tag": "CLAIMED",
+   "value": 28.5
+  },
+  "moonSynodicMonthDays": {
+   "exactMoonsPerYear": 12.3395,
+   "flagRef": "FLAG E-7",
+   "moonsPerYearClaimed": 13,
+   "source": "Moon & Sun; Gardening",
+   "tag": "FLAGGED",
+   "value": 29.6
+  },
+  "moonZodiacCycleDays": {
+   "daysPerSign": 2.3333,
+   "source": "Gardening",
+   "tag": "CLAIMED",
+   "value": 28.0,
+   "videoStatedDaysPerSign": 2.3
+  },
+  "solarDayHours": {
+   "source": "Angular Speed of Sun",
+   "tag": "CLAIMED",
+   "value": 24
+  },
+  "solarDaySeconds": {
+   "inputs": "24 * 3600",
+   "tag": "DERIVED",
+   "value": 86400
+  },
+  "solarYearDays": {
+   "source": "Motions of Sun and Moon",
+   "tag": "CLAIMED",
+   "value": 365.25
+  },
+  "starDomeAngularDegPerDay": {
+   "degPerHour": 14.9589,
+   "flagRef": "FLAG E-8",
+   "lagDegPerDay": 0.9856,
+   "measuredSiderealDisplay": "23h 56m 4s",
+   "source": "Angular Speed of Stars",
+   "statedPeriodDisplay": "24h 3.94m",
+   "tag": "FLAGGED",
+   "value": 359.0144
+  },
+  "sunAngularDegPerDay": {
+   "degPerHour": 15.0,
+   "source": "Angular Speed of Sun",
+   "tag": "DERIVED",
+   "value": 360.0
+  },
+  "sunMeanRadialStepKmPerDay": {
+   "inputs": "5,000 / 182.625",
+   "tag": "DERIVED",
+   "value": 27.3785,
+   "videoStated": 27.378
+  },
+  "sunShoHalfCyclePositions": {
+   "inputs": "365.25 / 2",
+   "tag": "DERIVED",
+   "value": 182.625
+  },
+  "tidalCycleMinutes": {
+   "altFullWaveMinutes": 745,
+   "altQuarterSwitchMinutes": 372,
+   "frequencyPerLunarDay": 2,
+   "fullWaveMinutes": 746,
+   "quarterSwitchMinutes": 373,
+   "source": "Tidal Activity; Fish Activity on Lunar Days",
+   "tag": "DERIVED"
+  }
+ },
+ "latitudeRings": {
+  "defaultMode": "board",
+  "flagRef": [
+   "FLAG E-2",
+   "FLAG E-3"
+  ],
+  "modes": {
+   "ae": {
+    "description": "Symmetric 7,500 / 10,000 / 12,500 km radii with standard North-centered Tropic order (Cancer inner, Capricorn outer). Matches notebook's 5,000 km tropic span and 2,500 km Equator-to-Tropic distance.",
+    "label": "AE-Consistent Symmetric Radii (Matches Notebook 5,000 km Span & Board Speed Column)",
+    "rings": {
+     "antarctic": {
+      "colorHex": "#CBD5E1",
+      "name": "Antarctic Circle",
+      "provisional": true,
+      "radiusKm": 17395.56,
+      "speedKmh": 4554.15,
+      "sunOrbitsHere": false,
+      "tag": "DERIVED"
+     },
+     "arctic": {
+      "colorHex": "#38BDF8",
+      "name": "Arctic Circle",
+      "provisional": true,
+      "radiusKm": 2604.44,
+      "speedKmh": 681.84,
+      "sunOrbitsHere": false,
+      "tag": "DERIVED"
+     },
+     "cancer": {
+      "colorHex": "#F43F5E",
+      "name": "Tropic of Cancer (Inner Tropic — Northern Summer)",
+      "radiusKm": 7500,
+      "speedKmh": 1963.5,
+      "tag": "DERIVED"
+     },
+     "capricorn": {
+      "colorHex": "#FACC15",
+      "name": "Tropic of Capricorn (Outer Tropic — Northern Winter)",
+      "radiusKm": 12500,
+      "speedKmh": 3272.49,
+      "tag": "DERIVED"
+     },
+     "equator": {
+      "colorHex": "#FB923C",
+      "name": "Equator",
+      "radiusKm": 10000,
+      "speedKmh": 2617.99,
+      "tag": "DERIVED"
+     }
+    }
+   },
+   "board": {
+    "description": "Uses printed whiteboard radii (5,000 / 7,500 / 12,500 km) with mathematically corrected 24h orbital speeds (2*pi*r/24). Provisional Arctic/Antarctic derived from 23.5 deg colatitude on r_Eq = 7,500 km.",
+    "label": "Whiteboard Printed Radii (Fixed 24h Speeds)",
+    "rings": {
+     "antarctic": {
+      "colorHex": "#CBD5E1",
+      "name": "Antarctic Circle",
+      "provisional": true,
+      "radiusKm": 13041.67,
+      "speedKmh": 3414.3,
+      "stepAlternativeKm": 15000,
+      "sunOrbitsHere": false,
+      "tag": "DERIVED"
+     },
+     "arctic": {
+      "colorHex": "#38BDF8",
+      "name": "Arctic Circle",
+      "provisional": true,
+      "radiusKm": 1958.33,
+      "speedKmh": 512.69,
+      "stepAlternativeKm": 2500,
+      "sunOrbitsHere": false,
+      "tag": "DERIVED"
+     },
+     "cancer": {
+      "boardPrintedSpeedKmh": 3270,
+      "colorHex": "#FACC15",
+      "name": "Tropic of Cancer (Board Ring 4 — Outer on Board, Flag E-3)",
+      "radiusKm": 12500,
+      "speedKmh": 3272.49,
+      "tag": "FIXED"
+     },
+     "capricorn": {
+      "boardPrintedSpeedKmh": 1962,
+      "colorHex": "#F43F5E",
+      "name": "Tropic of Capricorn (Board Ring 2 — Inner on Board, Flag E-3)",
+      "radiusKm": 5000,
+      "speedKmh": 1309.0,
+      "tag": "FIXED"
+     },
+     "equator": {
+      "boardPrintedSpeedKmh": 2626,
+      "colorHex": "#FB923C",
+      "name": "Equator",
+      "radiusKm": 7500,
+      "speedKmh": 1963.5,
+      "tag": "FIXED"
+     }
+    }
+   }
+  }
+ },
+ "luminaries": {
+  "daylightIonosphereAltitudeKm": {
+   "max": 80,
+   "min": 40,
+   "source": "Plasma Daylight",
+   "tag": "CLAIMED",
+   "unit": "km"
+  },
+  "moonAltitudeKm": {
+   "qualifier": "slightly lower than Sun",
+   "source": "Sun's and Moon's Altitude; Plasma Moon",
+   "tag": "CLAIMED",
+   "unit": "km",
+   "value": 5500
+  },
+  "moonDiameterKm": {
+   "source": "Plasma Moon; Sun Eclipse",
+   "tag": "CLAIMED",
+   "unit": "km",
+   "value": 51
+  },
+  "moonToEarthImpliedScale": {
+   "display": "1 : 980.39",
+   "inputs": "50,000 km Full Earth diameter / 51 km Moon lens diameter",
+   "ratio": 980.39,
+   "tag": "DERIVED"
+  },
+  "sunAltitudeKm": {
+   "flagRef": "FLAG E-6",
+   "note": "Whiteboard hSUN blank filled from notebook; 2,500 * tan(60 deg) = 4,330.13 km, not 5,500 km",
+   "source": "Sun's and Moon's Altitude; Plasma Sun",
+   "tag": "FLAGGED",
+   "tangentCheckValue": 4330.13,
+   "unit": "km",
+   "value": 5500
+  },
+  "sunDiameterKm": {
+   "source": "Plasma Sun; Sun Eclipse",
+   "tag": "CLAIMED",
+   "unit": "km",
+   "value": 51
+  },
+  "tropicSpanKm": {
+   "boardPrintedValue": 7500,
+   "equatorToCapricornKm": 2500,
+   "flagRef": "FLAG E-2",
+   "notebookValue": 5000,
+   "source": "Motions of Sun and Moon; Sun's and Moon's Altitude; Brian Whiteboard",
+   "tag": "FLAGGED",
+   "unit": "km"
+  }
+ },
+ "meta": {
+  "auditDate": "2026-12-05",
+  "creditNotice": "All cosmological claims, mechanisms, map rules, and source figures originate from Vibes of Cosmos. Rebuilt and audited for exploration and interactive visualization.",
+  "project": "Vibes of Cosmos — The Great Year Model",
+  "schemaVersion": "1.0.0",
+  "sourceCreator": "Vibes of Cosmos (YouTube / Selenetical Physics / Mountaindub)",
+  "tags": [
+   "CLAIMED",
+   "DERIVED",
+   "UNDEFINED",
+   "FIXED",
+   "FLAGGED"
+  ],
+  "units": {
+   "angle": "degrees",
+   "angularVelocity": "deg/day",
+   "area": "km^2",
+   "dayTime": "hours",
+   "epochTime": "years",
+   "length": "km",
+   "longTime": "days",
+   "radialStep": "km/day",
+   "shortTime": "seconds",
+   "speed": "km/h"
+  }
+ },
+ "realm": {
+  "fullEarthAreaKm2": {
+   "exactPiValue": 1963495408,
+   "note": "Exact match for pi = 3.14 * 25,000^2",
+   "source": "Surfaces & Dimensions of Continents and Oceans; Brian Whiteboard DAG20pNvWX8",
+   "tag": "CLAIMED",
+   "unit": "km^2",
+   "value": 1962500000
+  },
+  "fullEarthDiameterKm": {
+   "inputs": "2 * 25,000",
+   "source": "Derived from Full Earth Radius",
+   "tag": "DERIVED",
+   "unit": "km",
+   "value": 50000
+  },
+  "fullEarthRadiusKm": {
+   "inputs": "sqrt(1,962,500,000 / 3.14)",
+   "source": "Whiteboard Math Audit & Surfaces & Dimensions",
+   "tag": "DERIVED",
+   "unit": "km",
+   "value": 25000
+  },
+  "gridBoxKm": {
+   "areaKm2": 1000000,
+   "height": 1000,
+   "source": "Surfaces & Dimensions of Continents and Oceans",
+   "tag": "CLAIMED",
+   "width": 1000
+  },
+  "hiddenLandmassesKm2": {
+   "atlanticOcean": {
+    "note": "Largest ocean on Full Earth",
+    "source": "Surfaces & Dimensions",
+    "tag": "CLAIMED",
+    "value": 556000000
+   },
+   "atlantis": {
+    "regionHint": "Near Atlantic / west of West Africa",
+    "source": "Surfaces & Dimensions; Tidal Activity Example 4",
+    "tag": "CLAIMED",
+    "value": 25000000
+   },
+   "hyperborea": {
+    "regionHint": "Surrounds Magnetic North & polar energy hole",
+    "source": "Surfaces & Dimensions; Black Sun",
+    "tag": "CLAIMED",
+    "value": 6000000
+   },
+   "lemuria": {
+    "coordinates": "UNDEFINED",
+    "gap": "GAP — MISSING SOURCE: Atlantis and Lemuria on Plasma Moon Map",
+    "source": "Surfaces & Dimensions",
+    "tag": "CLAIMED",
+    "value": 28000000
+   },
+   "terraVista": {
+    "note": "Identified as Pangea ~12,000 years ago; largest landmass",
+    "source": "Surfaces & Dimensions; No Lithospheric Plates",
+    "tag": "CLAIMED",
+    "value": 434000000
+   }
+  },
+  "landAreaKm2": {
+   "exactPercent": 35.16,
+   "flagRef": "FLAG E-10",
+   "inputs": "1,962.5M - 1,272.5M",
+   "source": "Surfaces & Dimensions of Continents and Oceans",
+   "statedPercent": 34,
+   "tag": "DERIVED",
+   "unit": "km^2",
+   "value": 690000000
+  },
+  "oceanAreaKm2": {
+   "exactPercent": 64.84,
+   "flagRef": "FLAG E-10",
+   "source": "Surfaces & Dimensions of Continents and Oceans",
+   "statedPercent": 66,
+   "tag": "FLAGGED",
+   "unit": "km^2",
+   "value": 1272500000
+  }
+ },
+ "sevenCeilings": [
+  {
+   "ceiling": 1,
+   "name": "Earth / Sun / Moon / Stars",
+   "note": "Material plane & inner toroidal dome",
+   "periodDays": null,
+   "revPerYearExact": null,
+   "revPerYearStated": null,
+   "satellites": 0,
+   "tag": "CLAIMED"
+  },
+  {
+   "ceiling": 2,
+   "name": "Mercury",
+   "note": "Satellite of Sun; small-radius oscillation + phases",
+   "periodDays": 88.0,
+   "revPerYearExact": 4.1506,
+   "revPerYearStated": 4.14,
+   "satellites": 0,
+   "tag": "CLAIMED"
+  },
+  {
+   "ceiling": 3,
+   "flagRef": "FLAG E-9",
+   "name": "Venus",
+   "note": "Satellite of Sun; larger-radius oscillation + phases",
+   "periodDays": 224.7,
+   "revPerYearExact": 1.6255,
+   "revPerYearStated": 1.536,
+   "satellites": 0,
+   "tag": "FLAGGED"
+  },
+  {
+   "ceiling": 4,
+   "flagRef": "FLAG E-9",
+   "name": "Mars",
+   "note": "Encloses Mercury & Venus; 2 counter-rotating moons",
+   "periodDays": 696.98,
+   "revPerYearExact": 0.524,
+   "revPerYearStated": 0.5319,
+   "satellites": 2,
+   "tag": "FLAGGED"
+  },
+  {
+   "ceiling": 5,
+   "flagRef": "FLAG E-9",
+   "name": "Jupiter",
+   "note": "Encloses Mars (appears as Red Spot); 4 co-rotating moons; 0.0349 copied from Saturn",
+   "periodDays": 4334.0,
+   "revPerYearExact": 0.0843,
+   "revPerYearStated": 0.0349,
+   "satellites": 4,
+   "tag": "FLAGGED"
+  },
+  {
+   "ceiling": 6,
+   "name": "Saturn (Kronos)",
+   "note": "Encloses Jupiter; rings are open-aperture imprint of Jupiter's 4 moons",
+   "periodDays": 10822.0,
+   "revPerYearExact": 0.0338,
+   "revPerYearStated": 0.0349,
+   "satellites": 0,
+   "tag": "CLAIMED"
+  },
+  {
+   "ceiling": 7,
+   "name": "Uranus",
+   "note": "Outermost known ethereal toroidal ceiling",
+   "periodDays": null,
+   "revPerYearExact": null,
+   "revPerYearStated": null,
+   "satellites": 0,
+   "tag": "UNDEFINED"
+  }
+ ],
+ "theme": {
+  "accentsSparingly": {
+   "antiqueGold": "#C9A227",
+   "oxblood": "#6E2434",
+   "royalPurple": "#3B2A63"
+  },
+  "brandScope": "Uncle Logos colors ONLY — no character, logo, or persona",
+  "primaryLibraryEarth": {
+   "armyOlive": "#5A6136",
+   "clayRust": "#C96F2E",
+   "forestInk": "#26301C",
+   "leatherBrown": "#7A4E2D",
+   "warmCream": "#F2E8D5"
+  },
+  "whiteboardNeonPanel": {
+   "neonCrimson": "#F43F5E",
+   "neonCyan": "#38BDF8",
+   "neonGold": "#FACC15",
+   "neonGreen": "#4ADE80",
+   "neonOrange": "#FB923C",
+   "panelBg": "#0A0B0E",
+   "skyBlueField": "#132238"
+  }
+ }
+}

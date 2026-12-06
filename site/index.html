@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the Vibes of Cosmos Great Year model, trace its source claims, and audit the numbers behind its cycles.">
+  <title>The Great Year Machine | Vibes of Cosmos</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#hook">The Great Year Machine</a>
+      <nav aria-label="Main navigation">
+        <a href="#model">The model</a>
+        <a href="#math">The math</a>
+        <a href="#interactive">Clock &amp; model</a>
+        <a href="#audit">The audit</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <p id="load-status" class="shell" role="status" hidden></p>
+    <noscript><p class="shell">Enable JavaScript to see the reference tables and interactive diagrams.</p></noscript>
+    <section id="hook" class="hero" aria-labelledby="hook-title">
+      <div class="shell hero-layout">
+        <div>
+          <p class="eyebrow">An exploration and arithmetic audit</p>
+          <h1 id="hook-title">The Great Year Machine: <span>Inside the Vibes of Cosmos World Model</span></h1>
+          <p class="lede" data-copy="hook">Vibes of Cosmos imagines a stationary plane, a sky powered from below, and a cycle that moves whole climate zones.</p>
+          <p data-copy="framing">We document the creator’s claims and check their arithmetic. Internal mathematical consistency and empirical validation against measured astronomy are separate questions.</p>
+          <a class="button" href="#model">Explore the model</a>
+          <a class="hero-link" href="#math">Check the numbers</a>
+        </div>
+        <div class="hero-instrument" aria-hidden="true">
+          <div class="hero-orbit"><i></i><i></i><i></i><i></i></div>
+          <span class="instrument-axis"></span>
+        </div>
+      </div>
+    </section>
+    <section id="model" class="band" aria-labelledby="model-title">
+      <div class="shell">
+        <p class="eyebrow">The model</p>
+        <h2 id="model-title">How the Machine Runs: From Underground Coil to Neon Sky</h2>
+        <p class="section-intro" data-copy="model"></p>
+        <div class="panel-grid" data-panels="model"></div>
+      </div>
+    </section>
+    <section id="math" class="band" aria-labelledby="math-title">
+      <div class="shell">
+        <p class="eyebrow">The math</p>
+        <h2 id="math-title" data-copy="mathTitle">One Wheel at Three Speeds — Plus Every Number We Audited</h2>
+        <p class="section-intro" data-copy="math"></p>
+        <div class="panel-grid" data-panels="math"></div>
+        <div id="fractal-table"></div>
+        <div id="constants-table"></div>
+        <details class="disclosure">
+          <summary>Reproduce the derivations</summary>
+          <div id="derivations"></div>
+        </details>
+      </div>
+    </section>
+    <section id="great-year" class="band" aria-labelledby="great-year-title">
+      <div class="shell">
+        <p class="eyebrow">The Great Year &amp; Ground Epochs</p>
+        <h2 id="great-year-title" data-copy="greatYearTitle">The Great Year and a Wandering North Pole</h2>
+        <p class="section-intro" data-copy="greatYear"></p>
+        <div class="panel-grid" data-panels="greatYear"></div>
+      </div>
+    </section>
+    <section id="interactive" class="band" aria-labelledby="interactive-title">
+      <div class="shell">
+        <p class="eyebrow">The clock &amp; interactive model</p>
+        <h2 id="interactive-title">Turn the Clock Yourself: The Great Year Model in 3D</h2>
+        <div class="prague-layout">
+          <div>
+            <h3>The Prague Astronomical Clock</h3>
+            <p data-copy="prague"></p>
+            <p data-copy="hanus"></p>
+          </div>
+          <div id="prague-dial"></div>
+        </div>
+        <div id="prague-table"></div>
+        <!-- Lane A mount. Await window.vibesOfCosmosReady for the kernel API and this container. -->
+        <div class="engine-stage" id="great-year-3d" aria-label="Interactive Great Year model">
+          <p id="engine-status">The Great Year engine will appear here when integrated.</p>
+        </div>
+        <!-- Activate this module during Lane A integration, after supplying its Three.js import map and mount wiring. -->
+        <template id="great-year-engine">
+          <script type="module" src="./js/great-year-3d.js"></script>
+        </template>
+        <h3>Things to Try</h3>
+        <ul id="things-to-try" class="try-grid"></ul>
+      </div>
+    </section>
+    <section id="living-earth" class="band" aria-labelledby="living-earth-title">
+      <div class="shell">
+        <p class="eyebrow">Living Earth</p>
+        <h2 id="living-earth-title">Five Elements, Breathing Caves, and Seven Nested Ceilings</h2>
+        <p class="section-intro" data-copy="livingEarth"></p>
+        <div class="elements-layout">
+          <ol id="element-stack" class="element-stack" aria-label="Elements, from the upper domain down to the ground"></ol>
+          <div id="elements-table"></div>
+        </div>
+        <p data-copy="tides"></p>
+        <p data-copy="breathing"></p>
+        <ol id="ceiling-diagram" class="ceiling-diagram" aria-label="Toroidal ceilings, from innermost to outermost"></ol>
+        <div id="ceilings-table"></div>
+        <details class="disclosure">
+          <summary>Lunar gardening &amp; fish activity</summary>
+          <p data-copy="gardening"></p>
+        </details>
+      </div>
+    </section>
+    <section id="cycles" class="band" aria-labelledby="cycles-title">
+      <div class="shell">
+        <p class="eyebrow">Nested cycles of time</p>
+        <h2 id="cycles-title" data-copy="cyclesTitle">From Tides to Soil Seasons</h2>
+        <p class="section-intro" data-copy="cycles"></p>
+        <ol id="cycle-ladder" class="cycle-ladder"></ol>
+        <p class="callout" data-copy="etherGap"></p>
+      </div>
+    </section>
+    <section id="moon-map" class="band" aria-labelledby="moon-title">
+      <div class="shell">
+        <p class="eyebrow">The plasma Moon map</p>
+        <h2 id="moon-title">Flip the Moon: Continents, Trenches, and the Greater World</h2>
+        <p class="section-intro" data-copy="moonMap"></p>
+        <div class="moon-layout">
+          <figure class="moon-demo panel" aria-labelledby="moon-demo-title">
+            <h3 id="moon-demo-title">Mirror the Moon image</h3>
+            <div class="moon-disc" id="moon-disc" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <button type="button" id="moon-flip" aria-pressed="false" aria-controls="moon-disc moon-reading">Flip horizontally</button>
+            <p id="moon-reading" aria-live="polite"></p>
+          </figure>
+          <div>
+            <h3>Hidden landmasses by claimed area</h3>
+            <ul id="land-chart" class="land-chart"></ul>
+            <h3>The Moon Compass</h3>
+            <p data-copy="compass"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="audit" class="band" aria-labelledby="audit-title">
+      <div class="shell">
+        <p class="eyebrow">The audit ledger</p>
+        <h2 id="audit-title">What Doesn't Add Up — and What's Still Missing</h2>
+        <p class="section-intro" data-copy="audit"></p>
+        <div id="audit-flags"></div>
+        <details class="disclosure">
+          <summary>Notebook contradictions <span class="provenance" data-copy="q25"></span></summary>
+          <ul id="notebook-contradictions"></ul>
+        </details>
+        <details class="disclosure">
+          <summary>Undefined quantities and mechanisms</summary>
+          <ul id="undefined-variables"></ul>
+        </details>
+        <details class="disclosure">
+          <summary id="missing-title">Tier-1 videos without usable transcripts</summary>
+          <p data-copy="missing"></p>
+          <ul id="missing-sources" class="source-list"></ul>
+        </details>
+      </div>
+    </section>
+    <section id="credits" class="band credits" aria-labelledby="credits-title">
+      <div class="shell">
+        <p class="eyebrow">Credits &amp; provenance</p>
+        <h2 id="credits-title">Source Credits &amp; How to Explore Further</h2>
+        <p data-copy="credits"></p>
+        <p data-copy="engineering"></p>
+        <p data-copy="clockCredit"></p>
+        <ul id="credit-links" class="credit-links"></ul>
+        <dl id="provenance-legend" class="provenance-legend"></dl>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell"><a href="#hook">Back to the opening</a><span>Source creator · Vibes of Cosmos</span></div></footer>
+</body>
+</html>
